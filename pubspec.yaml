@@ -52,14 +52,32 @@ dependencies:
   lottie: ^3.3.1
   animate_do: ^4.2.0
   animated_icon: ^0.0.9
+  shimmer: ^3.0.0
 
   image_picker: ^1.1.2
   file_picker: ^10.2.0
   http: ^1.4.0
+  open_filex: ^4.4.0
+  permission_handler: ^12.0.1
+
+  just_audio: ^0.10.5
+  url_launcher: ^6.3.2
+  youtube_player_iframe: ^5.2.2
+  intl: ^0.20.2
+  crypto: ^3.0.6
 
   #widgets
   salomon_bottom_bar: ^3.3.2
   iconly: ^1.0.1
+
+
+  #communication
+  
+  zego_uikit_prebuilt_call: ^4.22.2
+  zego_uikit: ^2.28.38
+  zego_express_engine: 3.22.0
+
+  uuid: ^4.5.2
 
 dev_dependencies:
   flutter_test:

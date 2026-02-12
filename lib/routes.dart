@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:perfect_admin/widgets/bottom_bar.dart';
-import 'package:perfect_admin/screens/log_in_page.dart';
-import 'package:perfect_admin/screens/sign_up_page.dart';
-import 'package:perfect_admin/screens/tutor_request_page.dart';
-import 'package:perfect_admin/screens/splash_screen.dart';
-import 'package:perfect_admin/screens/welcome_page.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/pages/log_in_page.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/pages/sign_up_page.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/pages/tutor_request_page.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/pages/splash_screen.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/pages/welcome_page.dart';
+import 'package:perfect_admin/modules/bottom_bar/widget/bottom_bar.dart';
 
 class AppRoutess {
   static Route onGenerateRoute(RouteSettings settings) {

@@ -56,12 +56,12 @@ class CustomTextFormField extends StatelessWidget {
       inputFormatters: inputFormatters,
       decoration: InputDecoration(
         prefixText: prefixText,
-        prefixIcon: Icon(prefixIcon, color: Colors.blue),
+        prefixIcon: Icon(prefixIcon, color: PColors.primary),
         suffixIcon: obscureText
             ? IconButton(
                 icon: Icon(
                   isObscure ? Icons.visibility_off : Icons.visibility,
-                  color: Colors.blue,
+                  color: PColors.primary,
                 ),
                 onPressed: () {
                   context.read<ObscureTextCubit>().toggle();
@@ -72,15 +72,15 @@ class CustomTextFormField extends StatelessWidget {
         labelStyle: TextStyle(color: Colors.grey[800], fontWeight: FontWeight.w400),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
-          borderSide: BorderSide(color: PColors.bordermain)
+          borderSide: BorderSide(color: PColors.primary)
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
-          borderSide: BorderSide(color: PColors.bordermain)
+          borderSide: BorderSide(color: PColors.primary)
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
-          borderSide: BorderSide(color: PColors.borderfocused),
+          borderSide: BorderSide(color: PColors.primary),
         ),
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),

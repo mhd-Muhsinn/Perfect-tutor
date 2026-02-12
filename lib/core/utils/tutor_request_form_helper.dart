@@ -5,9 +5,9 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:perfect_admin/core/constants/colors.dart';
 import 'package:perfect_admin/core/utils/snackbar_helper.dart';
-import 'package:perfect_admin/data/blocs/trainer/trainer_request_bloc.dart';
-import 'package:perfect_admin/data/blocs/trainer/trainer_request_event.dart';
-import 'package:perfect_admin/data/cubits/image_certificate_cubit.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/blocs/trainer/trainer_request_bloc.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/blocs/trainer/trainer_request_event.dart';
+import 'package:perfect_admin/features/auth_become_tutor/presentation/cubits/image_certificate_cubit.dart';
 
 void submitForm(
     BuildContext context,

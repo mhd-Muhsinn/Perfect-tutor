@@ -22,5 +22,9 @@ class ResponsiveConfig {
   double percentWidth(double percent) => screenWidth * percent;
   double percentHeight(double percent) => screenHeight * percent;
 
+    double sp(double percent) {
+    return (screenWidth + screenHeight) / 2 * percent / 100;
+  }
+
 
 }

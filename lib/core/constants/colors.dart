@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 class PColors {
   //App theme colors
-  static const Color primary = Colors.blueAccent;
+  static const Color primary = Color(0xFFFFA726);
   static const Color secondary = Colors.white;
 
   //Icon
@@ -17,13 +17,17 @@ class PColors {
   static const Color backgrndPrimary = Color.fromARGB(255, 247, 247, 247);
 
   //Background Container Colors
-  static const Color containerBackground = Colors.blueAccent;
+  static const Color containerBackground = Color(0xFFFFA726);
 
   //Border Colors
   static const Color bordermain = Colors.blueAccent;
   static const Color borderfocused = Colors.blueAccent;
   static const Color bordererror = Colors.red;
 
+
+  //Shimmer colors
+  static const Color shimmerbasecolor = Color.fromARGB(255, 231, 231, 231);
+  static const Color shimmerhighlightcolor = Color.fromARGB(255, 245, 245, 245);
   //Button Colors
 
   //Errors & Validation Colors
